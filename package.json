@@ -5,8 +5,12 @@
   "license": "ISC",
   "author": "yaz10",
   "type": "module",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "test": "console.log(\"test command\")"
+    "start": "node --env-file=.env server.js",
+    "dev": "node --env-file=.env --watch server2.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
   }
-}
+} 

@@ -74,6 +74,4 @@ const server = http.createServer(async (req, res) => {
 //? this tells the browser to set up the server and start listening for requests on port 3000
 //* you already created the server above, now you are just telling it to listen for requests on port 3000
 const PORT = process.env.PORT; // you can access the .env file because we used the --env-file=.env flag in the package.json file
-server.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
-});
+server.listen(PORT, () => console.log(`Server is running on port ${PORT}`));
